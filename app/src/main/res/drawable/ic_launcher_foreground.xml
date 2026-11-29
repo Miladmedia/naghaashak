@@ -7,8 +7,20 @@
     <path
         android:fillColor="#FFFFFF"
         android:pathData="M54,24A30,30 0,1 0,84 54C84,62 77,66 70,66H64A6,6 0,0 0,64 78A6,6 0,0 1,58 84A30,30 0,0 1,24 54Z" />
-    <circle android:cx="40" android:cy="44" android:fillColor="#E63946" android:radius="5" />
-    <circle android:cx="54" android:cy="37" android:fillColor="#FCBF49" android:radius="5" />
-    <circle android:cx="68" android:cy="44" android:fillColor="#3A86FF" android:radius="5" />
-    <circle android:cx="44" android:cy="60" android:fillColor="#2A9D8F" android:radius="5" />
+    <!-- قرمز -->
+    <path
+        android:fillColor="#E63946"
+        android:pathData="M40,39A5,5 0,1 1,39.99,39Z" />
+    <!-- زرد -->
+    <path
+        android:fillColor="#FCBF49"
+        android:pathData="M54,32A5,5 0,1 1,53.99,32Z" />
+    <!-- آبی -->
+    <path
+        android:fillColor="#3A86FF"
+        android:pathData="M68,39A5,5 0,1 1,67.99,39Z" />
+    <!-- سبز -->
+    <path
+        android:fillColor="#2A9D8F"
+        android:pathData="M44,55A5,5 0,1 1,43.99,55Z" />
 </vector>
